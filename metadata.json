@@ -1,0 +1,8 @@
+{
+  "name": "Ammunje Village Asset Atlas",
+  "description": "Interactive village asset mapping and civic facility directory for Ammunje, Bantwal Taluk, Dakshina Kannada (PIN 574219), featuring live Google Maps exploration for schools, anganwadis, hospitals, and public infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
